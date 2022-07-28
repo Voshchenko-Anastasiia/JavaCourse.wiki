@@ -27,7 +27,7 @@ System.out.println(Arrays.toString(array));
 
 ***
 
-## **How it going:**
+## **How sorting going:**
 |Step | Array status |
 |:--| ----------------- | 
 |**Original list:**| 65  54  43  32  21|
