@@ -1,7 +1,7 @@
 
 ***
 
-### **Shuttle Sort**
+# **Shuttle Sort**
 **The Shuttle Sort** is similar to the Bubble Sort - in each pass through the numbers, we compare the n^th and (n + 1)^th numbers. It is different in that if we have to swap them, indicated by dashes in the table below. We then compare the smallest of this pair with the preceding number, and swap if necessary. Each time a swap is made, we compare with the previous number.
 
 ***
